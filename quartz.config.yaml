@@ -246,12 +246,13 @@ plugins:
   - source: "@quartz-community/recent-notes"
     enabled: true
     options:
-      title: Recent Notes
-      limit: 5
+      title: recent notes
+      limit: 2
       linkToMore: false
       showTags: true
     layout:
       position: left
+      display: desktop-only
       priority: 25
   - source: "@quartz-community/spacer"
     enabled: true

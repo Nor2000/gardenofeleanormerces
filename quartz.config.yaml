@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: gardenofeleanormerces.github.io/quartz
+  baseUrl: gardenofeleanormerces.xyz
   ignorePatterns:
     - private
     - templates

@@ -247,7 +247,7 @@ plugins:
     enabled: true
     options:
       title: recent notes
-      limit: 2
+      limit: 4
       linkToMore: false
       showTags: true
     layout:
